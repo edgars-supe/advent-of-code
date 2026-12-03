@@ -48,6 +48,13 @@ data class Point(
         }
     }
 
+    fun vector(other: Point): Point {
+        val dX = other.x - x
+        val dY = other.y - y
+
+        return Point(dX, dY)
+    }
+
     fun slope(other: Point): Point {
         val dX = other.x - x
         val dY = other.y - y
