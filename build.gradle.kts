@@ -18,7 +18,7 @@ sourceSets.test {
 }
 
 dependencies {
-    implementation(libs.kotlin.coroutines)
+    implementation(libs.kotlinx.coroutines)
 
     testImplementation(libs.junit.jupiter)
     testRuntimeOnly(libs.junit.platform.launcher)
